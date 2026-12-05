@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Citizen Dashboard | CleanTrack</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>♻ CleanTrack</h2>
+
+        <a href="{{ url_for('auth.logout') }}">Logout</a>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Welcome, {{ name }}! 👋</h1>
+
+        <p>
+            Together, let's keep our surroundings clean.
+        </p>
+
+        <a href="{{ url_for('citizen.report') }}" class="btn">
+            Report Garbage
+        </a>
+    </section>
+
+    <section class="features">
+
+        <div class="card">
+            <h3>📍 Report Garbage</h3>
+            <p>Report uncollected garbage in your area.</p>
+        </div>
+
+        <div class="card">
+            <h3>📋 My Complaints</h3>
+            <p>Track your submitted complaints.</p>
+        </div>
+
+        <div class="card">
+            <h3>📊 Complaint History</h3>
+            <p>View your previous reports.</p>
+        </div>
+
+    </section>
+
+</body>
+
+</html>

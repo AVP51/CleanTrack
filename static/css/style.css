@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f5;
+    color: #26352b;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+nav h2 {
+    color: #18864b;
+}
+
+nav a {
+    text-decoration: none;
+    color: #26352b;
+    margin-left: 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: #e4f3e8;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #18864b;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+    text-align: center;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #18864b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #176b3a;
+    color: white;
+}
+
+.register-container {
+    width: 380px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+    text-align: center;
+}
+
+.register-container h1 {
+    color: #18864b;
+    margin-bottom: 10px;
+}
+
+.register-container p {
+    margin: 15px 0;
+}
+
+.register-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #18864b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.register-container button:hover {
+    background: #176b3a;
+}
+
+.message {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.error {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.register-container select,
+.register-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+.register-container textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.register-container label {
+    display: block;
+    text-align: left;
+    margin-top: 12px;
+    font-weight: bold;
+}

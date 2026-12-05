@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | CleanTrack</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <section class="register-container">
+
+        <h1>Join CleanTrack 🌱</h1>
+
+        <p>Create your citizen account</p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+        <div class="message {{ category }}">
+            {{ message }}
+        </div>
+        {% endfor %}
+        {% endwith %}
+
+        <form method="POST">
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="tel" name="phone" placeholder="10-digit Phone Number" pattern="[0-9]{10}" maxlength="10"
+                required>
+
+            <input type="password" name="password" placeholder="Create Password" minlength="8" required>
+
+            <input type="password" name="confirm_password" placeholder="Confirm Password" minlength="8" required>
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <p>Already registered? <a href="/login">Login</a></p>
+
+        <a href="/">Back to Home</a>
+
+    </section>
+
+</body>
+
+</html>

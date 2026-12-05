@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Garbage | CleanTrack</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <section class="register-container">
+
+        <h1>Report Garbage ♻️</h1>
+
+        <p>Help us keep your surroundings clean.</p>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+        <div class="message {{ category }}">
+            {{ message }}
+        </div>
+        {% endfor %}
+        {% endwith %}
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <label>Garbage Category</label>
+
+            <select name="category" required>
+                <option value="">Select Category</option>
+                <option value="Household Waste">Household Waste</option>
+                <option value="Plastic Waste">Plastic Waste</option>
+                <option value="Construction Waste">Construction Waste</option>
+                <option value="Street Garbage">Street Garbage</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Description</label>
+
+            <textarea name="description" placeholder="Describe the garbage problem..." required></textarea>
+
+            <label>Upload Photograph</label>
+
+            <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" required>
+
+            <label>Location</label>
+
+            <input type="text" id="latitude" name="latitude" placeholder="Latitude" readonly required>
+
+            <input type="text" id="longitude" name="longitude" placeholder="Longitude" readonly required>
+
+            <button type="button" onclick="getLocation()">
+                📍 Detect My Location
+            </button>
+
+            <label>Address / Nearby Landmark</label>
+
+            <input type="text" name="address" placeholder="Enter nearby landmark">
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+        <a href="{{ url_for('citizen.dashboard') }}">Back to Dashboard</a>
+
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
